@@ -16,7 +16,7 @@ proxies:
     public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
     short-id: 664b92f5168dd1b4
   servername: storage-finland.peregrine-sub.net
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
