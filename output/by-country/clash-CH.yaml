@@ -19,14 +19,14 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: ncIkubmoDGslAA
 - name: 🇨🇭 瑞士 (Switzerland) 03 - xiaohe
-  server: leviko-ch3479.shopingggg.ir
+  server: 79.127.184.104
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 04 - xiaohe
-  server: 79.127.184.104
+  server: 79.127.184.75
   port: 19999
   udp: true
   type: ss
@@ -43,7 +43,7 @@ proxies:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
     short-id: e5bf7369f94cab43
   servername: www.apple.com
-  client-fingerprint: ios
+  client-fingerprint: edge
 - name: 🇨🇭 瑞士 (Switzerland) 06 - xiaohe
   server: 140.238.213.114
   port: 50160
