@@ -4,25 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.20.31.27",
+      "server": "104.24.0.1",
       "server_port": 443,
-      "uuid": "640943ce-18c9-4136-bc26-edd525292e1a",
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "relieved-alexia-voice-google-7eb68f94.koyeb.app",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/vless",
+        "path": "/ws",
         "headers": {
-          "Host": "relieved-alexia-voice-google-7eb68f94.koyeb.app"
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },

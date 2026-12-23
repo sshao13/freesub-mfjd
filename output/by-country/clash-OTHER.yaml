@@ -5,20 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.20.31.27
+  server: 104.24.0.1
   port: 443
   udp: true
-  type: vless
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless
+    path: /ws
     headers:
-      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
