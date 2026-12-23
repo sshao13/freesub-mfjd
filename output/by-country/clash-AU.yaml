@@ -25,9 +25,9 @@ proxies:
   type: trojan
   password: UX82473651
   sni: inviting-serval.otter826.click
-  skip-cert-verify: true
+  skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
-  server: liked-doe.otter826.click
+  server: 87.121.33.34
   port: 443
   udp: true
   type: trojan
@@ -52,14 +52,6 @@ proxies:
   type: trojan
   password: UX82473651
   sni: glad-mallard.otter826.click
-  skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 (Australia) 07 - xiaohe
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  type: trojan
-  password: e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1
-  sni: www.biliimg.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -72,7 +64,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
-  - 🇦🇺 澳大利亚 (Australia) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,6 +75,5 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
-  - 🇦🇺 澳大利亚 (Australia) 07 - xiaohe
 rules:
 - MATCH,PROXIES

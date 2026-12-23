@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇷 阿根廷 (Argentina) 01 - xiaohe
-  server: 149.22.83.129
+  server: 89.40.166.18
   port: 19999
   udp: true
   type: ss
