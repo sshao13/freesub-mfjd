@@ -32,8 +32,8 @@ proxies:
     headers:
       Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
 - name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 84.20.4.84
-  port: 1270
+  server: 178.95.224.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -43,8 +43,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 178.95.224.6
-  port: 11371
+  server: 84.20.4.84
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

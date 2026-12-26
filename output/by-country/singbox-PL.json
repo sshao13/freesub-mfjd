@@ -37,8 +37,8 @@
     {
       "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 04 - xiaohe",
-      "server": "84.20.4.84",
-      "server_port": 1270,
+      "server": "178.95.224.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -50,8 +50,8 @@
     {
       "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 05 - xiaohe",
-      "server": "178.95.224.6",
-      "server_port": 11371,
+      "server": "84.20.4.84",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
